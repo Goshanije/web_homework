@@ -4,56 +4,77 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main class="main-block">
-        <section class="section-welcome">
-            <header class="header-block">
-                <div class="header-logo">
-                    <p>IT WEBSITE</p>
-                </div>
+    <header class="header-block">
+        <div class="header-container">
+            <div class="header-logo">
+                <p>IT WEBSITE</p>
+            </div>
 
-                <nav class="header-nav">
-                    <ul>
-                        <li>Services</li>
-                        <li>Media</li>
-                        <li>Cases</li>
-                        <li>FAQ</li>
-                        <li>Contacts</li>
-                    </ul>
-                </nav>
+            <nav class="header-nav">
+                <ul>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Media</a></li>
+                    <li><a href="#">Cases</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contacts</a></li>
+                </ul>
+            </nav>
 
-                <div class="header-contacts">
+            <div class="header-contacts">
+                <div class="contact-link">
                     <img src="images/phone.svg" alt="иконка телефона">
                     <a href="tel:+71111111111">+7 (111) 111 11 11</a>
-                    <a href="tel:+71111111111">+7 (111) 111 11 11</a>
-
-                    <img src="images/mail.svg" alt="иконка письма">
-                    <a href="mailtro:itcompany@mail.com">itcompany@mail.com</a>
                 </div>
-            </header>
-
-            <div class="about-company">
-                <h1>Development of mobile applications and web services of any complexity</h1>
-                <p>We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers' devices</p>
+                <div class="contact-link">
+                    <img src="images/phone.svg" alt="иконка телефона">
+                    <a href="tel:+71111111111">+7 (111) 111 11 11</a>
+                </div>
+                <div class="contact-link">
+                    <img src="images/mail.svg" alt="иконка письма">
+                    <a href="mailto:itcompany@mail.com">itcompany@mail.com</a>
+                </div>
             </div>
+        </div>
+    </header>
 
-            <div class="get-consultation">
-                <h3>Leave your contacts and we will call you back within 30 minutes</h3>
+    <main class="main-block">
+        <section class="section-welcome">
+            <div class="welcome-container">
+                <div class="welcome-left">
+                    <div class="about-company">
+                        <h1>Development of <span>mobile applications</span> and <span>web services</span> of any complexity</h1>
+                        <p>We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers' devices</p>
+                    </div>
 
-                <form action="#" class="form-get-consultation">
-                    <label for="phone">Phone number</label>
-                    <img src="images/flag.png" alt="флаг казахстана">
-                    <input type="tel" name="phone" id="phone">
+                    <div class="get-consultation">
+                        <h3>Leave your contacts and we will call you back within 30 minutes</h3>
 
-                    <label for="name">Full names</label>
-                    <input type="text" name="name" id="name">
+                        <form action="#" class="form-get-consultation">
+                            <div class="input-block">
+                                <label for="phone">Phone number</label>
+                                <div class="phone-field">
+                                    <img src="images/flag.png" alt="флаг казахстана">
+                                    <input type="tel" name="phone" id="phone" placeholder="+7 (111) 111-11-11">
+                                </div>
+                            </div>
 
-                    <button>Get consultation</button>
-                </form>
+                            <div class="input-block">
+                                <label for="name">Full names</label>
+                                <input type="text" name="name" id="name" placeholder="Иван Иванов">
+                            </div>
+
+                            <button type="submit">Get consultation</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="welcome-image">
+                    <img src="images/welcome.png" alt="телефон на заднем плане">
+                </div>
             </div>
-
-            <img src="images/welcome.png" alt="телефон на заднем плане">
         </section>
 
         <section class="development-cycle">
@@ -208,112 +229,136 @@
                         <p>Business analysis / iOS / Android / QA / UI/UX Design</p>
                     </div>
 
-                    <div class="kazakhstan">
-                        <img src="images/kazakhstan-icon.svg" alt="kazakhstan icon">
-                        <p>Kazakhstan</p>
-                    </div>
-                    <div class="medicine">
-                        <img src="images/medicine-icon.svg" alt="Medicine icon">
-                        <p>Medicine</p>
-                    </div>
-
-                    <div class="statistic-user-growth">
-                        <h3>400%</h3>
-                        <p>User Growth</p>
-                    </div>
-                    <div class="statistic-active-users">
-                        <h3>+ 200 000</h3>
-                        <p>Active Users</p>
+                    <div class="i-teka-location">
+                        <div class="location-item">
+                            <img src="images/geo.svg" alt="иконка геолокации">
+                            <p>Kazakhstan</p>
+                        </div>
+                        <div class="location-item">
+                            <img src="images/work.svg" alt="иконка портфеля">
+                            <p>Medicine</p>
+                        </div>
                     </div>
 
-                    <div class="download-links">
-                        <a href="#">
-                            <img src="images/download-apple.png" alt="">
-                        </a>
-                        <a href="#">
-                            <img src="images/download-google.png" alt="">
-                        </a>
+                    <div class="i-teka-stats">
+                        <div class="stat-item">
+                            <h3>400%</h3>
+                            <p>User Growth</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>+ 200 000</h3>
+                            <p>Active Users</p>
+                        </div>
+                    </div>
+
+                    <div class="i-teka-apps">
+                        <a href="#"><img src="images/appstore.png" alt="App Store"></a>
+                        <a href="#"><img src="images/googleplay.png" alt="Google Play"></a>
+                    </div>
+
+                    <div class="i-teka-image">
+                        <img src="images/iteka.png" alt="Интерфейс приложения I-teka">
                     </div>
                 </div>
-
-                <img src="images/prouded-projects.png" alt="картинка телефона">
             </div>
         </section>
 
         <section class="discuss-project">
-            <div class="discuss-project-info">
-                <h2>Let's discuss Your project</h2>
-                <p>Let's figure out how to create an effective application, its cost and terms of its development</p>
+            <div class="discuss-container">
+                <div class="discuss-info">
+                    <h2>Let's discuss Your project</h2>
+                    <p>Let's figure out how to create an effective application, its cost and terms of its development</p>
+                </div>
+
+                <form action="#" class="discuss-form">
+                    <div class="input-block">
+                        <label for="discuss-phone">Best phone number</label>
+                        <div class="phone-field">
+                            <img src="images/flag.png" alt="флаг казахстана">
+                            <input type="tel" name="discuss-phone" id="discuss-phone" placeholder="+7 (111) 111-11-11">
+                        </div>
+                    </div>
+
+                    <div class="input-block">
+                        <label for="discuss-name">Full name</label>
+                        <input type="text" name="discuss-name" id="discuss-name" placeholder="Иван Иванов">
+                    </div>
+
+                    <button type="submit">Discuss the project</button>
+                </form>
             </div>
-
-            <form action="#">
-                <label for="best-phone">Best phone number</label>
-                <img src="images/flag.png" alt="флаг казахстана">
-                <input type="text" name="best-phone" id="best-phone">
-
-                <label for="full-name">Full name</label>
-                <input type="text" name="full-name" id="full-name">
-
-                <button type="submit">Discuss the project</button>
-            </form>
         </section>
 
-        <section class="app-stages">
+        <section class="development-stages">
             <h2>Application Development Stages</h2>
 
-            <div class="app-stages-block">
-                <img src="images/app-stages-icon1.svg" alt="Analysis icon">
-                <h3>Analysis</h3>
-                <p>We write technical specifications for development, taking into account the business processes and technologies of the customer and the needs of users.</p>
-            </div>
+            <div class="stages-grid">
+                <div class="stage-card">
+                    <div class="stage-header">
+                        <img src="images/stage-analysis.svg" alt="Analysis">
+                        <h3>Analysis</h3>
+                    </div>
+                    <p>We write technical specifications for development, taking into account the business processes and technologies of the customer and the needs of users.</p>
+                </div>
 
-            <div class="app-stages-block">
-                <img src="images/app-stages-icon2.svg" alt="Design icon">
-                <h3>Design</h3>
-                <p>We adapt the customer's corporate identity to the platform guidelines. We draw convenient and understandable interfaces.</p>
-            </div>
+                <div class="stage-card">
+                    <div class="stage-header">
+                        <img src="images/stage-design.svg" alt="Design">
+                        <h3>Design</h3>
+                    </div>
+                    <p>We adapt the customer's corporate identity to the platform guidelines. We draw convenient and understandable interfaces.</p>
+                </div>
 
-            <div class="app-stages-block">
-                <img src="images/app-stages-icon3.svg" alt="Development icon">
-                <h3>Development</h3>
-                <p>We create an extensible architecture, write clean and stable code. We integrate with customer technologies.</p>
-            </div>
+                <div class="stage-card">
+                    <div class="stage-header">
+                        <img src="images/stage-dev.svg" alt="Development">
+                        <h3>Development</h3>
+                    </div>
+                    <p>We create an extensible architecture, write clean and stable code. We integrate with customer technologies.</p>
+                </div>
 
-            <div class="app-stages-block">
-                <img src="images/app-stages-icon4.svg" alt="Testing icon">
-                <h3>Testing</h3>
-                <p>We carry out functional testing and do bug fixes. We adapt the application to different phone resolutions</p>
-            </div>
+                <div class="stage-card">
+                    <div class="stage-header">
+                        <img src="images/stage-testing.svg" alt="Testing">
+                        <h3>Testing</h3>
+                    </div>
+                    <p>We carry out functional testing and do bug fixes. We adapt the application to different phone resolutions</p>
+                </div>
 
-            <div class="app-stages-block">
-                <img src="images/app-stages-icon5.svg" alt="Launching icon">
-                <h3>Launching</h3>
-                <p>We design the application page and publish it in the App Store and Google Play stores.</p>
-            </div>
+                <div class="stage-card">
+                    <div class="stage-header">
+                        <img src="images/stage-launch.svg" alt="Launching">
+                        <h3>Launching</h3>
+                    </div>
+                    <p>We design the application page and publish it in the App Store and Google Play stores.</p>
+                </div>
 
-            <div class="app-stages-block">
-                <img src="images/app-stages-icon6.svg" alt="Support icon">
-                <h3>Support</h3>
-                <p>We monitor the stability of the application, update it for new devices and versions of iOS and Android.</p>
+                <div class="stage-card">
+                    <div class="stage-header">
+                        <img src="images/stage-support.svg" alt="Support">
+                        <h3>Support</h3>
+                    </div>
+                    <p>We monitor the stability of the application, update it for new devices and versions of iOS and Android.</p>
+                </div>
             </div>
         </section>
 
-        <section class="about-team">
+        <section class="our-team">
             <div class="team-info">
                 <h2>Our team</h2>
                 <p>Thousand is a full-cycle digital production company with its own product analytics, design, web and mobile development.</p>
 
-                <div class="statistic-team">
-                    <div class="team-members">
-                        <h2>28</h2>
+                <div class="team-stats">
+                    <div class="team-stat-item">
+                        <h3>28</h3>
                         <p>team members</p>
                     </div>
-                    <div class="count-projects">
-                        <h2>+100</h2>
+                    <div class="team-stat-item">
+                        <h3>+100</h3>
                         <p>projects</p>
                     </div>
-                    <div class="in-it-years">
-                        <h2>7 years</h2>
+                    <div class="team-stat-item">
+                        <h3>7 years</h3>
                         <p>in IT sphere</p>
                     </div>
                 </div>
@@ -321,93 +366,104 @@
                 <p>All the necessary specialists - from a designer to a tester - are on our staff. We hire the best specialists in the market. It's expensive but worth it</p>
             </div>
 
-            <div class="link-to-video">
-                <a href="#">
-                    <img src="images/preview-video.png" alt="превью видео">
-                </a>
+            <div class="team-image">
+                <img src="images/team.png" alt="Команда">
             </div>
         </section>
 
-        <section class="ebook-block">
-            <h2>Get the book for free by leaving your contacts</h2>
+        <section class="free-book">
+            <div class="book-form-block">
+                <h2>Get the book for free by leaving your contacts</h2>
 
-            <form action="#" class="send-ebook">
-                <label for="phone3">Phone number</label>
-                <img src="images/flag.png" alt="флаг казахстана">
-                <input type="tel" name="phone" id="phone3">
+                <form action="#" class="book-form">
+                    <div class="input-block">
+                        <label for="book-phone">Phone number</label>
+                        <div class="phone-field">
+                            <img src="images/flag.png" alt="флаг казахстана">
+                            <input type="tel" name="book-phone" id="book-phone" placeholder="+7 (111) 111-11-11">
+                        </div>
+                    </div>
 
-                <label for="name3">Full names</label>
-                <input type="text" name="name" id="name3">
+                    <div class="input-block">
+                        <label for="book-name">Full names</label>
+                        <input type="text" name="book-name" id="book-name" placeholder="Иван Иванов">
+                    </div>
 
-                <label for="mail">email</label>
-                <input type="mail" name="mail" id="mail">
+                    <div class="input-block">
+                        <label for="book-email">email</label>
+                        <input type="email" name="book-email" id="book-email" placeholder="example@mail.com">
+                    </div>
 
-                <button>Send me ebook to my mail</button>
-            </form>
+                    <button type="submit">Send me ebook to my mail</button>
+                </form>
+            </div>
 
-            <img src="images/ebook.png" alt="картинка ебука">
+            <div class="book-image">
+                <img src="images/book.png" alt="Книга">
+            </div>
         </section>
 
         <section class="faq">
             <h2>FAQ</h2>
 
-            <div class="faq-block">
-                <p>What is the cost of a mobile application?</p>
-                <button>
-                    <img src="images/plus-icon.svg" alt="иконка кнопки">
-                </button>
-            </div>
-            <div class="faq-block">
-                <p>Do you provide a guarantee for the mobile application?</p>
-                <button>
-                    <img src="images/plus-icon.svg" alt="иконка кнопки">
-                </button>
-            </div>
-            <div class="faq-block">
-                <p>How long will development take?</p>
-                <button>
-                    <img src="images/plus-icon.svg" alt="иконка кнопки">
-                </button>
-            </div>
-            <div class="faq-block">
-                <p>I will not tell my idea, do you guarantee confidentiality?</p>
-                <button>
-                    <img src="images/plus-icon.svg" alt="иконка кнопки">
-                </button>
-            </div>
-
-            <footer class="it-website">
-                <h2>IT WEBSITE</h2>
-
-                <div class="footer-info-block">
-                    <div class="footer-info">
-                        <img src="images/footer-phone-icon.svg" alt="иконка телефона">
-                        <p>Contact nums</p>
-                        <p>+7 (778) 395 90 26</p>
-                    </div>
-                    <div class="footer-info">
-                        <img src="images/footer-mail-icon.svg" alt="иконка почты">
-                        <p>Post</p>
-                        <p>mail@mail.com</p>
-                    </div>
-                    <div class="footer-info">
-                        <img src="images/footer-map-icon.svg" alt="иконка map">
-                        <p>Adress</p>
-                        <p>City city, steet st. 90</p>
-                    </div>
-                    <div class="footer-info">
-                        <img src="images/footer-file-icon.svg" alt="иконка файла">
-                        <p>Leave a request</p>
-                        <p>Leave a request</p>
-                    </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>What is the cost of a mobile application?</h3>
+                    <img src="images/plus.svg" alt="Открыть">
                 </div>
-
-                <div class="end-sentenses">
-                    <img src="images/world-icon.svg" alt="иконка карты казахстана">
-                    <p>We work throughout world</p>
+                <div class="faq-item">
+                    <h3>Do you provide a guarantee for the mobile application?</h3>
+                    <img src="images/plus.svg" alt="Открыть">
                 </div>
-            </footer>
+                <div class="faq-item">
+                    <h3>How long will development take?</h3>
+                    <img src="images/plus.svg" alt="Открыть">
+                </div>
+                <div class="faq-item">
+                    <h3>I will not tell my idea, do you guarantee confidentiality?</h3>
+                    <img src="images/plus.svg" alt="Открыть">
+                </div>
+            </div>
         </section>
     </main>
-</body>
-</html>
+
+    <footer class="it-website">
+        <h2>IT WEBSITE</h2>
+
+        <div class="footer-info-block">
+            <div class="footer-info">
+                <div class="footer-info-title">
+                    <img src="images/footer-phone-icon.svg" alt="иконка телефона">
+                    <span>Contact nums</span>
+                </div>
+                <p>+7 (778) 395 90 26</p>
+            </div>
+
+            <div class="footer-info">
+                <div class="footer-info-title">
+                    <img src="images/footer-mail-icon.svg" alt="иконка почты">
+                    <span>Post</span>
+                </div>
+                <p>mail@mail.com</p>
+            </div>
+
+            <div class="footer-info">
+                <div class="footer-info-title">
+                    <img src="images/footer-map-icon.svg" alt="иконка map">
+                    <span>Adress</span>
+                </div>
+                <p>City city, steet st. 90</p>
+            </div>
+
+            <div class="footer-info">
+                <div class="footer-info-title">
+                    <img src="images/footer-file-icon.svg" alt="иконка файла">
+                    <span>Leave a request</span>
+                </div>
+                <p>Leave a request</p>
+            </div>
+        </div>
+
+        <div class="end-sentenses">
+            <img src="images/world-icon.svg" alt="иконка карты">
+            <span>We work throughout world</span>
